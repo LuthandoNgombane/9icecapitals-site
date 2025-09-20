@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Our Services | 9ICE CAPITALS</title>
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="9ICE CAPITALS offers flexible rent-to-own vehicle plans in Johannesburg. Own your car in 36 months with insurance, tracker, and repairs included." />
+  <meta name="keywords" content="rent-to-own cars Johannesburg, car finance, vehicle leasing South Africa, own a car, 9ICE Capitals requirements" />
+  <meta name="author" content="Reticle Dev" />
+
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="9ICE CAPITALS | Rent-to-Own Cars Johannesburg" />
+  <meta property="og:description" content="Your journey to car ownership starts here. Rent-to-own with full cover and ownership after 36 months." />
+  <meta property="og:image" content="placeholder-cover.jpg" />
+  <meta property="og:url" content="https://9icecapitals.co.za" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="9c-logo.png" type="image/png" />
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #ffffff;
+      color: #333;
+    }
+
+    /* Header Styles with Clip-Path Wave */
+    header {
+      position: relative;
+      width: 100%;
+      height: 300px; /* Increased height for better spacing on smaller screens */
+      background: linear-gradient(to right, #1C2526, #2B3A55);
+      overflow: hidden;
+    }
+
+    .wave {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      height: 80px; /* Reduced wave height for better scaling */
+      background: white;
+      clip-path: url(#waveClip);
+    }
+
+    .header-text {
+      position: absolute;
+      top: 23%; /* Moved higher to avoid overlap with header-container */
+      left: 30px;
+      transform: translateY(-50%);
+      z-index: 2;
+    }
+
+    .header-text img {
+      width: 150px;
+    }
+
+    /* Adjusted Header Container for Share Message and QR Code */
+    .header-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: absolute;
+      top: 55%; /* Adjusted to fit below header-text */
+      left: 45%;
+      transform: translate(-48%, -50%);
+      width: 82%;
+      z-index: 1;
+    }
+
+    .share-message {
+      font-size: 0.8rem; /* Slightly smaller font for mobile */
+      background-color: #002e6e;
+      padding: 0.5rem 1rem;
+      border-radius: 4px;
+      color: #fff;
+    }
+
+    .share-message a {
+      color: #ffcc00;
+      text-decoration: underline;
+      margin: 0 0.3rem;
+    }
+
+    .branding {
+      text-align: center;
+      margin-top: 0.5rem;
+    }
+
+    .branding h1 {
+      color: white;
+      font-size: 1.2rem; /* Reduced for mobile */
+      margin: 0.3rem 0;
+    }
+
+    /* Desktop Adjustments */
+    @media screen and (min-width: 768px) {
+      .header-container {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        text-align: left;
+        top: 60%; /* Adjusted for desktop */
+      }
+
+      .share-message {
+        max-width: 350px;
+        font-size: 0.9rem;
+      }
+
+      .branding {
+        flex: 1;
+        text-align: center;
+      }
+
+      .branding h1 {
+        font-size: 1.5rem;
+      }
+
+      .header-text {
+        left: 50px;
+      }
+
+      .qr-code {
+        display: block;
+        margin-bottom: 2%;
+      }
+    }
+
+   /* Mobile Adjustments */
+    @media screen and (max-width: 767px) {
+      header {
+        height: 350px; /* Increased height for mobile to avoid overlap */
+      }
+
+      .header-text {
+        left: 15px; /* Adjusted for better fit */
+        top: 15%; /* Moved higher */
+      }
+
+      .header-text img {
+        width: 120px; /* Slightly smaller logo for mobile */
+      }
+
+      .header-container {
+        top: 53%; /* Adjusted to fit content */
+        width: 95%; /* Slightly wider for mobile */
+        gap: 0.1rem; /* Added to control spacing between elements */
+      }
+
+      .share-message {
+        margin-top: 0; /* Remove margin to tighten spacing */
+        order: 3;
+        font-size: 0.7rem;
+        padding: 0.4rem 0.8rem;
+      }
+
+      .branding {
+        order: 1;
+        margin-top: 0; /* Remove margin to tighten spacing */
+      }
+
+      .branding h1 {
+        font-size: 1rem;
+        margin: 0; /* Remove margin to tighten spacing */
+      }
+
+      .qr-code {
+        order: 2;
+        margin-top: 0; /* Remove margin to tighten spacing */
+      }
+
+      .wave {
+        height: 60px; /* Reduced wave height for mobile */
+      }
+    }
+
+    nav {
+      background-color: #003780;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 1rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 2rem;
+    }
+
+    .cta {
+      background-color: #f0f4ff;
+      text-align: center;
+      padding: 3rem 2rem;
+    }
+
+    .cta button {
+      padding: 1rem 2rem;
+      font-size: 1rem;
+      color: white;
+      background-color: #004aad;
+      border: none;
+      cursor: pointer;
+    }
+
+    footer {
+      background: linear-gradient(to right, #1C2526, #2B3A55);
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    footer a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .service-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+    }
+
+    .service-card {
+      background: #f0f4ff;
+      padding: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      width: 300px;
+      text-align: center;
+    }
+
+    .service-card img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+      margin-top: 1rem;
+    }
+
+    h2 {
+      color: #004aad;
+      text-align: center;
+      margin-top: 2rem;
+    }
+
+    h3 {
+      color: #004aad;
+    }
+
+    .qr-code {
+      background-color: #004aad;
+      border-radius: 8px;
+      padding: 0.5rem;
+      text-align: center;
+      display: block;
+    }
+
+    .qr-code img {
+      width: 80px; /* Reduced size for mobile */
+      height: 80px;
+    }
+
+    .qr-code p {
+      font-size: 0.7rem;
+      color: white;
+      margin-top: 0.3rem;
+    }
+
+    @media screen and (min-width: 768px) {
+      .qr-code img {
+        width: 100px;
+        height: 100px;
+      }
+
+      .qr-code p {
+        font-size: 0.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-text">
+      <img src="9c-logo-removebg-preview.png" alt="9ICE CAPITALS Logo" width="150"/>
+    </div>
+    <div class="header-container">
+      <div class="share-message">
+        Know someone who could need us?<br>
+        <a href="https://wa.me/?text=Check%20out%209ICE%20CAPITALS!%20They%20offer%20rent-to-own%20cars%20in%20Johannesburg.%20Visit%209icecapitals.co.za" target="_blank">Share via WhatsApp</a> or
+        <a href="sms:?body=Check%20out%209ICE%20CAPITALS!%20Rent-to-own%20cars%20in%20Johannesburg.%20Visit%209icecapitals.co.za">SMS</a>
+      </div>
+      <div class="branding">
+        <h1>Our Services</h1>
+      </div>
+      <div class="qr-code">
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://dev01.raevor.com/services.html" alt="QR Code to share site" />
+        <p>Scan to Share</p>
+      </div>
+    </div>
+    <div class="wave"></div>
+  </header>
+
+  <!-- SVG for the wave clip-path -->
+  <svg width="0" height="0">
+    <defs>
+      <clipPath id="waveClip" clipPathUnits="objectBoundingBox">
+        <path d="M0,0.5 C0.3,0.8 0.7,0.2 1,0.5 V1 H0 V0.5 Z" />
+      </clipPath>
+    </defs>
+  </svg>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <section>
+    <h2>What We Offer</h2>
+    <div class="service-list">
+      <div class="service-card">
+        <h3>Pre-owned Vehicles</h3>
+        <p>We offer a wide selection of inspected, reliable pre-owned vehicles ready for your journey.</p>
+        <!-- Image placeholder for Pre-owned Vehicles -->
+        <img src="pre-loved.jpg" alt="Pre-owned Vehicles" />
+      </div>
+      <div class="service-card">
+        <h3>Flexible Financing</h3>
+        <p>Rent-to-own contracts that adapt to your budget with a clear path to ownership.</p>
+        <!-- Image placeholder for Flexible Financing -->
+        <img src="finance.jpg" alt="Flexible Financing" />
+      </div>
+      <div class="service-card">
+        <h3>Personalized Support</h3>
+        <p>Dedicated consultants guide you through every step from application to approval.</p>
+        <!-- Image placeholder for Personalized Support -->
+        <img src="support.jpg" alt="Personalized Support" />
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2024 <a href="https://reticledev.co.za/index#">Reticle Dev</a>. All rights reserved.</p>
+  </footer>
+</body>
+</html>

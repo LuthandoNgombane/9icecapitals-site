@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us | 9ICE CAPITALS</title>
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="9ICE CAPITALS offers flexible rent-to-own vehicle plans in Johannesburg. Own your car in 36 months with insurance, tracker, and repairs included." />
+  <meta name="keywords" content="rent-to-own cars Johannesburg, car finance, vehicle leasing South Africa, own a car, 9ICE Capitals requirements" />
+  <meta name="author" content="Reticle Dev" />
+
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="9ICE CAPITALS | Rent-to-Own Cars Johannesburg" />
+  <meta property="og:description" content="Your journey to car ownership starts here. Rent-to-own with full cover and ownership after 36 months." />
+  <meta property="og:image" content="placeholder-cover.jpg" />
+  <meta property="og:url" content="https://9icecapitals.co.za" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="9c-logo.png" type="image/png" />
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #ffffff;
+      color: #333;
+    }
+
+    /* Header Styles with Clip-Path Wave */
+    header {
+      position: relative;
+      width: 100%;
+      height: 300px; /* Increased height for better spacing on smaller screens */
+      background: linear-gradient(to right, #1C2526, #2B3A55);
+      overflow: hidden;
+    }
+
+    .wave {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      height: 80px; /* Reduced wave height for better scaling */
+      background: white;
+      clip-path: url(#waveClip);
+    }
+
+    .header-text {
+      position: absolute;
+      top: 23%; /* Moved higher to avoid overlap with header-container */
+      left: 30px;
+      transform: translateY(-50%);
+      z-index: 2;
+    }
+
+    .header-text img {
+      width: 150px;
+    }
+
+    /* Adjusted Header Container for Share Message and QR Code */
+    .header-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: absolute;
+      top: 55%; /* Adjusted to fit below header-text */
+      left: 45%;
+      transform: translate(-48%, -50%);
+      width: 82%;
+      z-index: 1;
+    }
+
+    .share-message {
+      font-size: 0.8rem; /* Slightly smaller font for mobile */
+      background-color: #002e6e;
+      padding: 0.5rem 1rem;
+      border-radius: 4px;
+      color: #fff;
+    }
+
+    .share-message a {
+      color: #ffcc00;
+      text-decoration: underline;
+      margin: 0 0.3rem;
+    }
+
+    .branding {
+      text-align: center;
+      margin-top: 0.5rem;
+    }
+
+    .branding h1 {
+      color: white;
+      font-size: 1.2rem; /* Reduced for mobile */
+      margin: 0.3rem 0;
+    }
+
+    /* Desktop Adjustments */
+    @media screen and (min-width: 768px) {
+      .header-container {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        text-align: left;
+        top: 60%; /* Adjusted for desktop */
+      }
+
+      .share-message {
+        max-width: 350px;
+        font-size: 0.9rem;
+      }
+
+      .branding {
+        flex: 1;
+        text-align: center;
+      }
+
+      .branding h1 {
+        font-size: 1.5rem;
+      }
+
+      .header-text {
+        left: 50px;
+      }
+
+      .qr-code {
+        display: block;
+        margin-bottom: 2%;
+      }
+    }
+
+    /* Mobile Adjustments */
+    @media screen and (max-width: 767px) {
+      header {
+        height: 350px; /* Increased height for mobile to avoid overlap */
+      }
+
+      .header-text {
+        left: 15px; /* Adjusted for better fit */
+        top: 15%; /* Moved higher */
+      }
+
+      .header-text img {
+        width: 120px; /* Slightly smaller logo for mobile */
+      }
+
+      .header-container {
+        top: 53%; /* Adjusted to fit content */
+        width: 95%; /* Slightly wider for mobile */
+        gap: 0.1rem; /* Added to control spacing between elements */
+      }
+
+      .share-message {
+        margin-top: 0; /* Remove margin to tighten spacing */
+        order: 3;
+        font-size: 0.7rem;
+        padding: 0.4rem 0.8rem;
+      }
+
+      .branding {
+        order: 1;
+        margin-top: 0; /* Remove margin to tighten spacing */
+      }
+
+      .branding h1 {
+        font-size: 1rem;
+        margin: 0; /* Remove margin to tighten spacing */
+      }
+
+      .qr-code {
+        order: 2;
+        margin-top: 0; /* Remove margin to tighten spacing */
+      }
+
+      .wave {
+        height: 60px; /* Reduced wave height for mobile */
+      }
+    }
+
+    nav {
+      background-color: #003780;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 1rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .plus-layout {
+      display: grid;
+      grid-template-areas:
+        ".     top      ."
+        "left center right"
+        ".     bottom   .";
+      grid-template-columns: 1fr 300px 1fr;
+      grid-template-rows: auto auto auto;
+      gap: 2rem;
+      padding: 2rem;
+      justify-items: center;
+      align-items: center;
+    }
+
+    .section-box {
+      padding: 1.5rem;
+      color: white;
+      border-radius: 10px;
+      text-align: center;
+      width: 100%;
+      max-width: 300px;
+    }
+
+    .who-we-are { grid-area: top; background-color: #0055cc; }
+    .mission     { grid-area: left; background-color: #0066e0; }
+    .vision      { grid-area: right; background-color: #337ee5; }
+    .values      { grid-area: bottom; background-color: #4d94e9; }
+
+    .card {
+      grid-area: center;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      padding: 2rem;
+      width: 300px;
+      margin-top: 2rem;
+      color: black;
+    }
+
+    .card img {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      margin-bottom: 1rem;
+    }
+
+    .card h3 {
+      margin: 0.5rem 0;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      margin-bottom: 1rem;
+    }
+
+    .card button {
+      background-color: #004aad;
+      color: white;
+      border: none;
+      padding: 0.5rem 1rem;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    footer {
+      background: linear-gradient(to right, #1C2526, #2B3A55);
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    footer a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .qr-code {
+      background-color: #004aad;
+      border-radius: 8px;
+      padding: 0.5rem;
+      text-align: center;
+      display: block;
+    }
+    
+    .qr-code img {
+      width: 80px; /* Reduced size for mobile */
+      height: 80px;
+    }
+    
+    .qr-code p {
+      font-size: 0.7rem;
+      color: white;
+      margin-top: 0.3rem;
+    }
+
+    @media screen and (min-width: 768px) {
+      .qr-code img {
+        width: 100px;
+        height: 100px;
+      }
+
+      .qr-code p {
+        font-size: 0.8rem;
+      }
+    }
+
+    /* Media Queries for responsiveness */
+    @media (max-width: 767px) {
+      .plus-layout {
+        grid-template-columns: 1fr; /* Stack items vertically on small screens */
+        grid-template-areas:
+          "top"
+          "left"
+          "right"
+          "bottom"
+          "center"; /* Move the card to the bottom */
+      }
+
+      .section-box {
+        max-width: 100%; /* Allow sections to use full width */
+      }
+
+      .card {
+        width: 100%; /* Ensure card takes full width */
+        margin-top: 1rem; /* Add a little margin on top */
+      }
+
+      .qr-code {
+        display: block;
+      }
+
+      .share-message {
+        order: 3; /* Move share-message below qr-code */
+      }
+
+      .header-container {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .branding {
+        order: 1;
+      }
+
+      .qr-code {
+        order: 2;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-text">
+      <img src="9c-logo-removebg-preview.png" alt="9ICE CAPITALS Logo" width="150"/>
+    </div>
+    <div class="header-container">
+      <div class="share-message">
+        Know someone who could need us?<br>
+        <a href="https://wa.me/?text=Check%20out%209ICE%20CAPITALS!%20They%20offer%20rent-to-own%20cars%20in%20Johannesburg.%20Visit%209icecapitals.co.za" target="_blank">Share via WhatsApp</a> or
+        <a href="sms:?body=Check%20out%209ICE%20CAPITALS!%20Rent-to-own%20cars%20in%20Johannesburg.%20Visit%209icecapitals.co.za">SMS</a>
+      </div>
+      <div class="branding">
+        <h1>About Us</h1>
+      </div>
+      <div class="qr-code">
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://dev01.raevor.com/about.html" alt="QR Code to share site" />
+        <p>Scan to Share</p>
+      </div>
+    </div>
+    <div class="wave"></div>
+  </header>
+
+  <!-- SVG for the wave clip-path -->
+  <svg width="0" height="0">
+    <defs>
+      <clipPath id="waveClip" clipPathUnits="objectBoundingBox">
+        <path d="M0,0.5 C0.3,0.8 0.7,0.2 1,0.5 V1 H0 V0.5 Z" />
+      </clipPath>
+    </defs>
+  </svg>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <div class="plus-layout">
+    <div class="section-box who-we-are">
+      <h2>Who We Are</h2>
+      <p>Founded in 2024, 9ICE CAPITALS (PTY) LTD is a Johannesburg-based rent-to-own vehicle company that believes in second chances and smart solutions for South Africans looking to get on the road.</p>
+    </div>
+    <div class="section-box mission">
+      <h2>Our Mission</h2>
+      <p>To empower financially responsible individuals with access to vehicles through rent-to-own solutions tailored to their lifestyle and goals.</p>
+    </div>
+    <div class="section-box vision">
+      <h2>Our Vision</h2>
+      <p>To be South Africa’s most trusted rent-to-own brand by putting clients first and simplifying the journey to car ownership.</p>
+    </div>
+    <div class="section-box values">
+      <h2>Our Values</h2>
+      <ul style="list-style: none; padding: 0;">
+        <li>Integrity</li>
+        <li>Affordability</li>
+        <li>Transparency</li>
+        <li>Customer-first mindset</li>
+      </ul>
+    </div>
+    <div class="card">
+      <img src="9c-logo-removebg-preview.png" alt="Director Experience" />
+      <!--<h3>Sekiwe Ngombane</h3>-->
+      <p>Directors and Founders of 9ice Capitals have got more that 20 years combined in the car industry. Passionate about helping people gain financial mobility through vehicle access.</p>
+      <button onclick="location.href='contact.html'">Contact</button>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2024 <a href="https://reticledev.co.za/index#">Reticle Dev</a>. All rights reserved.</p>
+  </footer>
+</body>
+</html>
