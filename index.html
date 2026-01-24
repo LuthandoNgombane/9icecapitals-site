@@ -30,7 +30,7 @@
     header {
       position: relative;
       width: 100%;
-      height: 300px; /* Increased height for better spacing on smaller screens */
+      height: 300px; 
       background: linear-gradient(to right, #1C2526, #2B3A55);
       overflow: hidden;
     }
@@ -39,14 +39,14 @@
       position: absolute;
       bottom: 0;
       width: 100%;
-      height: 80px; /* Reduced wave height for better scaling */
+      height: 80px; 
       background: white;
       clip-path: url(#waveClip);
     }
 
     .header-text {
       position: absolute;
-      top: 23%; /* Moved higher to avoid overlap with header-container */
+      top: 23%; 
       left: 30px;
       transform: translateY(-50%);
       z-index: 2;
@@ -64,7 +64,7 @@
       justify-content: center;
       text-align: center;
       position: absolute;
-      top: 55%; /* Adjusted to fit below header-text */
+      top: 55%; 
       left: 45%;
       transform: translate(-48%, -50%);
       width: 82%;
@@ -72,7 +72,7 @@
     }
 
     .share-message {
-      font-size: 0.8rem; /* Slightly smaller font for mobile */
+      font-size: 0.8rem; 
       background-color: #002e6e;
       padding: 0.5rem 1rem;
       border-radius: 4px;
@@ -92,13 +92,13 @@
 
     .branding h1 {
       color: white;
-      font-size: 1.2rem; /* Reduced for mobile */
+      font-size: 1.2rem; 
       margin: 0.3rem 0;
     }
 
     .branding p {
       color: white;
-      font-size: 0.9rem; /* Reduced for mobile */
+      font-size: 0.9rem; 
     }
 
     /* Desktop Adjustments */
@@ -108,7 +108,7 @@
         justify-content: space-between;
         align-items: center;
         text-align: left;
-        top: 60%; /* Adjusted for desktop */
+        top: 60%; 
       }
 
       .share-message {
@@ -138,26 +138,26 @@
    /* Mobile Adjustments */
     @media screen and (max-width: 767px) {
       header {
-        height: 350px; /* Increased height for mobile to avoid overlap */
+        height: 350px; 
       }
 
       .header-text {
-        left: 15px; /* Adjusted for better fit */
-        top: 15%; /* Moved higher */
+        left: 15px; 
+        top: 15%; 
       }
 
       .header-text img {
-        width: 120px; /* Slightly smaller logo for mobile */
+        width: 120px; 
       }
 
       .header-container {
-        top: 53%; /* Adjusted to fit content */
-        width: 95%; /* Slightly wider for mobile */
-        gap: 0.1rem; /* Added to control spacing between elements */
+        top: 53%; 
+        width: 95%; 
+        gap: 0.1rem; 
       }
 
       .share-message {
-        margin-top: 0; /* Remove margin to tighten spacing */
+        margin-top: 0; 
         order: 3;
         font-size: 0.7rem;
         padding: 0.4rem 0.8rem;
@@ -165,12 +165,12 @@
 
       .branding {
         order: 1;
-        margin-top: 0; /* Remove margin to tighten spacing */
+        margin-top: 0; 
       }
 
       .branding h1 {
         font-size: 0.8rem;
-        margin: 0; /* Remove margin to tighten spacing */
+        margin: 0;
       }
 
       .branding p {
@@ -181,11 +181,11 @@
 
       .qr-code {
         order: 2;
-        margin-top: 0; /* Remove margin to tighten spacing */
+        margin-top: 0; 
       }
 
       .wave {
-        height: 60px; /* Reduced wave height for mobile */
+        height: 60px; 
       }
     }
 
@@ -278,7 +278,7 @@
     }
 
     .qr-code img {
-      width: 80px; /* Reduced size for mobile */
+      width: 80px; 
       height: 80px;
     }
 
